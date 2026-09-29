@@ -1,0 +1,336 @@
+{
+ "acquisition": "code/acquire_cube.py and code/assemble_cube.py with the per-cube design files",
+ "analysis": "code/dense_analysis.py --dataset c1301_s<k> --analytic with the snapshot's documented constants; pooled with code/pool_dense.py",
+ "block_points": 16,
+ "dataset": "isotropic8192",
+ "integrity_check": [
+  "all blocks present and finite",
+  "Poisson residual RMS / RMS(2Q) on the central 160^3 (eighth-order differences) inside poisson_gate_range (code/snapshot_qc.py)"
+ ],
+ "poisson_gate_basis": "[min/2, 2 max] of the Poisson-residual ratios of the ten snapshot-4 cubes (0.0213 to 0.0632)",
+ "poisson_gate_range": [
+  0.01063521951523612,
+  0.1264316245841411
+ ],
+ "rule": "rng.integers(0, 501, size=3) * 16 per draw with numpy default_rng(seed); reject Chebyshev overlap < 192; first 10 accepted = cubes, next 2 = ordered spares used only to replace a cube that fails the integrity check",
+ "side_points": 192,
+ "snapshots": {
+  "s0": {
+   "L1": 1.2438,
+   "R_lambda": 1256.8,
+   "eps": 1.3668,
+   "eta": 0.00049837,
+   "h_over_eta": 1.5389979211084546,
+   "kmax_eta": 1.92,
+   "nu": 4.385e-05,
+   "readme_snapshot": 0,
+   "run_label": "7N.apr03",
+   "seed": 26092931,
+   "spares": {
+    "spare_10": [
+     592,
+     7376,
+     512
+    ],
+    "spare_11": [
+     3520,
+     7472,
+     4560
+    ]
+   },
+   "targets": {
+    "cube_00": [
+     2432,
+     6336,
+     6736
+    ],
+    "cube_01": [
+     2544,
+     2144,
+     3760
+    ],
+    "cube_02": [
+     576,
+     4192,
+     2592
+    ],
+    "cube_03": [
+     6272,
+     2928,
+     4880
+    ],
+    "cube_04": [
+     3600,
+     5920,
+     2400
+    ],
+    "cube_05": [
+     3904,
+     7504,
+     4576
+    ],
+    "cube_06": [
+     272,
+     64,
+     4416
+    ],
+    "cube_07": [
+     2192,
+     5056,
+     3168
+    ],
+    "cube_08": [
+     6960,
+     688,
+     4336
+    ],
+    "cube_09": [
+     2512,
+     3360,
+     6192
+    ]
+   },
+   "tau_eta": 0.005664118279081609,
+   "time": 3.7952,
+   "time_index": 1
+  },
+  "s1": {
+   "L1": 1.1862,
+   "R_lambda": 1285.3,
+   "eps": 1.2683,
+   "eta": 0.00050778,
+   "h_over_eta": 1.5104777540328895,
+   "kmax_eta": 1.96,
+   "nu": 4.385e-05,
+   "readme_snapshot": 1,
+   "run_label": "6A.dec22",
+   "seed": 26092711,
+   "spares": {
+    "spare_10": [
+     32,
+     2608,
+     2720
+    ],
+    "spare_11": [
+     5760,
+     1392,
+     3264
+    ]
+   },
+   "targets": {
+    "cube_00": [
+     4944,
+     1024,
+     4880
+    ],
+    "cube_01": [
+     928,
+     1152,
+     2832
+    ],
+    "cube_02": [
+     3696,
+     7312,
+     5344
+    ],
+    "cube_03": [
+     2384,
+     2624,
+     3872
+    ],
+    "cube_04": [
+     1664,
+     6480,
+     4416
+    ],
+    "cube_05": [
+     3744,
+     2336,
+     4976
+    ],
+    "cube_06": [
+     4272,
+     5856,
+     6160
+    ],
+    "cube_07": [
+     7520,
+     5920,
+     4720
+    ],
+    "cube_08": [
+     6400,
+     6144,
+     6160
+    ],
+    "cube_09": [
+     5008,
+     6896,
+     5584
+    ]
+   },
+   "tau_eta": 0.005879952295476785,
+   "time": 2.3938,
+   "time_index": 2
+  },
+  "s2": {
+   "L1": 1.2792,
+   "R_lambda": 1271.5,
+   "eps": 1.3536,
+   "eta": 0.00049958,
+   "h_over_eta": 1.53527041503427,
+   "kmax_eta": 1.93,
+   "nu": 4.385e-05,
+   "readme_snapshot": 2,
+   "run_label": "q6.lag",
+   "seed": 26092932,
+   "spares": {
+    "spare_10": [
+     2544,
+     2768,
+     5872
+    ],
+    "spare_11": [
+     4864,
+     3888,
+     128
+    ]
+   },
+   "targets": {
+    "cube_00": [
+     7008,
+     7168,
+     4160
+    ],
+    "cube_01": [
+     5664,
+     2224,
+     32
+    ],
+    "cube_02": [
+     768,
+     6800,
+     3184
+    ],
+    "cube_03": [
+     1920,
+     1792,
+     6976
+    ],
+    "cube_04": [
+     192,
+     5184,
+     2896
+    ],
+    "cube_05": [
+     1760,
+     2928,
+     2432
+    ],
+    "cube_06": [
+     320,
+     7968,
+     496
+    ],
+    "cube_07": [
+     2528,
+     5824,
+     320
+    ],
+    "cube_08": [
+     1632,
+     5376,
+     208
+    ],
+    "cube_09": [
+     4256,
+     4384,
+     3776
+    ]
+   },
+   "tau_eta": 0.005691668873243396,
+   "time": 4.2912,
+   "time_index": 3
+  },
+  "s3": {
+   "L1": 1.3192,
+   "R_lambda": 1284.6,
+   "eps": 1.3612,
+   "eta": 0.00049888,
+   "h_over_eta": 1.5374246190322733,
+   "kmax_eta": 1.93,
+   "nu": 4.385e-05,
+   "readme_snapshot": 3,
+   "run_label": "F6.lag",
+   "seed": 26092933,
+   "spares": {
+    "spare_10": [
+     912,
+     6352,
+     7680
+    ],
+    "spare_11": [
+     2624,
+     2176,
+     7936
+    ]
+   },
+   "targets": {
+    "cube_00": [
+     2800,
+     6976,
+     4288
+    ],
+    "cube_01": [
+     6976,
+     1776,
+     7904
+    ],
+    "cube_02": [
+     6304,
+     7200,
+     7600
+    ],
+    "cube_03": [
+     4304,
+     5488,
+     3056
+    ],
+    "cube_04": [
+     256,
+     2928,
+     6160
+    ],
+    "cube_05": [
+     7296,
+     6864,
+     4528
+    ],
+    "cube_06": [
+     560,
+     2096,
+     3696
+    ],
+    "cube_07": [
+     1776,
+     6976,
+     4464
+    ],
+    "cube_08": [
+     3728,
+     2832,
+     5088
+    ],
+    "cube_09": [
+     5488,
+     4432,
+     6384
+    ]
+   },
+   "tau_eta": 0.005675757459990436,
+   "time": 4.9124,
+   "time_index": 4
+  }
+ },
+ "valid_side_points": 160
+}

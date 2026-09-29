@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+/cubes/
+/work/
+/per_cube_exports/
+/per_cube_exports.tar.gz

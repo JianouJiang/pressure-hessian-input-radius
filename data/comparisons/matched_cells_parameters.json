@@ -1,0 +1,184 @@
+{
+ "description": "settings of code/matched_cells_export.py and code/matched_cells_pool.py (10 x 10 strain x enstrophy grid)",
+ "export": {
+  "K_edges": [
+   0,
+   0.0625,
+   0.125,
+   0.25,
+   0.5,
+   1,
+   2,
+   4,
+   8,
+   16,
+   "inf"
+  ],
+  "Z_edges": [
+   0,
+   0.0625,
+   0.125,
+   0.25,
+   0.5,
+   1,
+   2,
+   4,
+   8,
+   16,
+   "inf"
+  ],
+  "cell_index": "ik*10 + iz",
+  "n_cells": 100,
+  "COARSE_K": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "COARSE_Z": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   2,
+   2,
+   3
+  ],
+  "PEXP": [
+   -0.25
+  ],
+  "SG": [
+   8.0
+  ],
+  "mlm_seed": "26092211 + i",
+  "constructions": {
+   "mlm": {
+    "generations": 6,
+    "tau": 0.6,
+    "cubes": "00-39"
+   },
+   "mlm_gen4": {
+    "generations": 4,
+    "tau": 0.6,
+    "cubes": "00-09"
+   },
+   "mlm_tau0p3": {
+    "generations": 6,
+    "tau": 0.3,
+    "cubes": "00-09"
+   },
+   "mlm_tau1p2": {
+    "generations": 6,
+    "tau": 1.2,
+    "cubes": "00-09"
+   }
+  }
+ },
+ "replay_gate": {
+  "K_map_to_56_cells": [
+   0,
+   0,
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "Z_map_to_56_cells": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "n_cell": "exact",
+  "n_cell_bp": "exact",
+  "hist_keys": [
+   "hist_E",
+   "hist_N",
+   "hist_K",
+   "hist_Z"
+  ],
+  "hist_abs_diff_fraction_max": 1e-05,
+  "sum_keys": [
+   "sum_x2",
+   "sum_b2",
+   "sum_nT2",
+   "sum_nH2"
+  ],
+  "sum_rel_max": 1e-06
+ },
+ "support": {
+  "candidates": "K<1 (strain bins 0-4) x all 10 enstrophy bands = 50 cells",
+  "rule": {
+   "min_pooled_count": 20000,
+   "min_cubes": 3,
+   "min_points_per_cube": 2000,
+   "applies_to": "each arm separately, 40 cubes"
+  },
+  "partial_support_below": 0.95
+ },
+ "primary": {
+  "estimator": "std_contrast of code/matched_comparison.py on the support cells",
+  "lam": 0.5,
+  "seed": 26092401,
+  "draws": 2000,
+  "threshold_eta": 0.95,
+  "loo": true,
+  "paired_change_vs_v1": true
+ },
+ "diagnostics": {
+  "D4_B": {
+   "flag_weight": 0.1,
+   "flag_decades": 0.1,
+   "beta_K": -0.26,
+   "beta_Z": -0.22,
+   "imbalance_summary": true
+  },
+  "D1_B": {
+   "seed": 26092401,
+   "draws": 2000,
+   "cubes": "00-09",
+   "rule": "as D1"
+  },
+  "D2_B": {
+   "seed": 26092402,
+   "draws": 2000,
+   "min_points_per_cell_per_cube": 500,
+   "min_cube_coverage_of_dns_weak_volume": 0.9,
+   "rule": "as D2"
+  },
+  "D5_B": {
+   "ratio_band": [
+    0.5,
+    1.5
+   ]
+  },
+  "D6_B": {
+   "threshold": 0.7
+  }
+ },
+ "secondary": [
+  "S1_B reverse",
+  "S2_B raw and composition share",
+  "S3_B cellwise with sup-t band",
+  "S5_B lambda 0.25 and 0.75"
+ ]
+}

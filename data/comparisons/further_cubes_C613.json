@@ -1,0 +1,162 @@
+{
+ "cube_set": [
+  "further_00",
+  "further_01",
+  "further_02",
+  "further_03",
+  "further_04",
+  "further_05",
+  "further_06",
+  "further_07",
+  "further_08",
+  "further_10",
+  "further_11",
+  "further_12",
+  "further_13",
+  "further_14",
+  "further_15",
+  "further_16",
+  "further_17",
+  "further_18",
+  "further_19",
+  "further_20"
+ ],
+ "n_cubes": 20,
+ "seed": 26092541,
+ "draws": 2000,
+ "level": 0.9875,
+ "claims": {
+  "C0": {
+   "point": -0.27605544055145925,
+   "ci": [
+    -0.347711165014859,
+    -0.22537856884119148
+   ],
+   "undefined_fraction": 0.0,
+   "R_med_bins": [
+    12.57530204398522,
+    8.412937453376124,
+    7.157674959911512,
+    6.179363506473023
+   ],
+   "K_medians": [
+    0.3838477033415354,
+    1.3468154431682025,
+    2.6071795393759514,
+    5.133065700202258
+   ],
+   "outcome": "CONFIRMED"
+  },
+  "C1": {
+   "point": 0.5997307754068338,
+   "ci": [
+    0.5506842851390833,
+    0.6894383491644618
+   ],
+   "Rc_S": 8.648223675410181,
+   "Rc_H": 5.186605890745486,
+   "Rc_S_ci": [
+    7.988241036090505,
+    9.877749175912399
+   ],
+   "Rc_H_ci": [
+    4.587720796056718,
+    6.4700633374747785
+   ],
+   "outcome": "CONFIRMED"
+  },
+  "C2": {
+   "delta": 1.5954225358345955,
+   "ci": [
+    -0.038032556478227175,
+    3.5351759105834817
+   ],
+   "R_D": 12.669689122298038,
+   "R_Mstar": 11.074266586463443,
+   "R_D_ci": [
+    11.281737047120346,
+    14.672898281522375
+   ],
+   "R_Mstar_ci": [
+    10.338548587409253,
+    12.143144508418123
+   ],
+   "cells_used": 33,
+   "cells_dropped": [],
+   "coverage_of_dns_K_lt_1": 0.9920089374869153,
+   "coverage_of_reference_volume": 0.9920089374869153,
+   "undefined_draw_fraction": 0.0,
+   "censored_draw_fraction": 0.0,
+   "partial_support": false,
+   "outcome": "NOT CONFIRMED"
+  },
+  "C3": {
+   "delta": 3.3447289009452135,
+   "ci": [
+    1.1894376689696593,
+    "inf"
+   ],
+   "R_D": 14.505132063571384,
+   "R_Mstar": 11.16040316262617,
+   "R_D_ci": [
+    12.682555542556745,
+    "inf"
+   ],
+   "R_Mstar_ci": [
+    10.448197191185235,
+    12.334794693586911
+   ],
+   "cells_used": 20,
+   "cells_dropped": [],
+   "coverage_of_dns_K_lt_1": 0.6918021356245257,
+   "coverage_of_reference_volume": 1.0,
+   "undefined_draw_fraction": 0.0,
+   "censored_draw_fraction": 0.0005,
+   "partial_support": false,
+   "outcome": "CONFIRMED"
+  }
+ },
+ "secondary": {
+  "C3prime": {
+   "delta": -1.6405465231769192,
+   "ci": [
+    -2.652415887022371,
+    -0.5553244885704425
+   ],
+   "R_D": 9.239948359841172,
+   "R_Mstar": 10.880494883018091,
+   "R_D_ci": [
+    8.496312446584179,
+    10.268459873362016
+   ],
+   "R_Mstar_ci": [
+    9.975347122757917,
+    12.006738700473361
+   ],
+   "cells_used": 13,
+   "cells_dropped": [],
+   "coverage_of_dns_K_lt_1": 0.30020680186238957,
+   "coverage_of_reference_volume": 0.9740716486492286,
+   "undefined_draw_fraction": 0.0,
+   "censored_draw_fraction": 0.0,
+   "outcome": "CONFIRMED",
+   "partial_support": false,
+   "level": 0.975
+  }
+ },
+ "claim_family": {
+  "claims": [
+   "C0",
+   "C1",
+   "C2",
+   "C3"
+  ],
+  "level": 0.9875,
+  "outcomes": {
+   "C0": "CONFIRMED",
+   "C1": "CONFIRMED",
+   "C2": "NOT CONFIRMED",
+   "C3": "CONFIRMED"
+  }
+ }
+}

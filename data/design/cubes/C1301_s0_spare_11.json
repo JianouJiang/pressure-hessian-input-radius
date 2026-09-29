@@ -1,0 +1,15 @@
+{
+ "block_points": 16,
+ "dataset": "isotropic8192",
+ "origin_native_0based": [
+  3520,
+  7472,
+  4560
+ ],
+ "origin_seed": 26092931,
+ "role": "spare",
+ "side_points": 192,
+ "simulation": "C1301",
+ "snapshot": 0,
+ "time_index": 1
+}

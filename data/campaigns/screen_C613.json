@@ -1,0 +1,2105 @@
+{
+ "label": "isotropic8192_s5",
+ "dataset": "isotropic8192",
+ "time": 6,
+ "seed": 260931,
+ "eligible_tiles": 577,
+ "batches": [
+  {
+   "at": "reconstructed",
+   "status": "success",
+   "points": 4096,
+   "note": "batch record rebuilt 13:04 BST after the first screen process was killed mid-write; points are in the npz and the manifest"
+  },
+  {
+   "at": "reconstructed",
+   "status": "success",
+   "points": 4096,
+   "note": "batch record rebuilt 13:04 BST after the first screen process was killed mid-write; points are in the npz and the manifest"
+  },
+  {
+   "at": "reconstructed",
+   "status": "success",
+   "points": 4096,
+   "note": "batch record rebuilt 13:04 BST after the first screen process was killed mid-write; points are in the npz and the manifest"
+  },
+  {
+   "at": "reconstructed",
+   "status": "success",
+   "points": 4096,
+   "note": "batch record rebuilt 13:04 BST after the first screen process was killed mid-write; points are in the npz and the manifest"
+  },
+  {
+   "at": "reconstructed",
+   "status": "success",
+   "points": 4096,
+   "note": "batch record rebuilt 13:04 BST after the first screen process was killed mid-write; points are in the npz and the manifest"
+  },
+  {
+   "at": "reconstructed",
+   "status": "success",
+   "points": 4096,
+   "note": "batch record rebuilt 13:04 BST after the first screen process was killed mid-write; points are in the npz and the manifest"
+  },
+  {
+   "at": "reconstructed",
+   "status": "success",
+   "points": 4096,
+   "note": "batch record rebuilt 13:04 BST after the first screen process was killed mid-write; points are in the npz and the manifest"
+  },
+  {
+   "at": "reconstructed",
+   "status": "success",
+   "points": 4096,
+   "note": "batch record rebuilt 13:04 BST after the first screen process was killed mid-write; points are in the npz and the manifest"
+  },
+  {
+   "at": "reconstructed",
+   "status": "success",
+   "points": 4096,
+   "note": "batch record rebuilt 13:04 BST after the first screen process was killed mid-write; points are in the npz and the manifest"
+  },
+  {
+   "at": "reconstructed",
+   "status": "success",
+   "points": 4096,
+   "note": "batch record rebuilt 13:04 BST after the first screen process was killed mid-write; points are in the npz and the manifest"
+  },
+  {
+   "at": "reconstructed",
+   "status": "success",
+   "points": 4096,
+   "note": "batch record rebuilt 13:04 BST after the first screen process was killed mid-write; points are in the npz and the manifest"
+  },
+  {
+   "at": "reconstructed",
+   "status": "success",
+   "points": 4096,
+   "note": "batch record rebuilt 13:04 BST after the first screen process was killed mid-write; points are in the npz and the manifest"
+  },
+  {
+   "at": "reconstructed",
+   "status": "success",
+   "points": 4096,
+   "note": "batch record rebuilt 13:04 BST after the first screen process was killed mid-write; points are in the npz and the manifest"
+  },
+  {
+   "at": "reconstructed",
+   "status": "success",
+   "points": 4096,
+   "note": "batch record rebuilt 13:04 BST after the first screen process was killed mid-write; points are in the npz and the manifest"
+  },
+  {
+   "at": "reconstructed",
+   "status": "success",
+   "points": 4096,
+   "note": "batch record rebuilt 13:04 BST after the first screen process was killed mid-write; points are in the npz and the manifest"
+  },
+  {
+   "at": "reconstructed",
+   "status": "success",
+   "points": 4096,
+   "note": "batch record rebuilt 13:04 BST after the first screen process was killed mid-write; points are in the npz and the manifest"
+  },
+  {
+   "at": "reconstructed",
+   "status": "success",
+   "points": 4096,
+   "note": "batch record rebuilt 13:04 BST after the first screen process was killed mid-write; points are in the npz and the manifest"
+  },
+  {
+   "at": "reconstructed",
+   "status": "success",
+   "points": 4096,
+   "note": "batch record rebuilt 13:04 BST after the first screen process was killed mid-write; points are in the npz and the manifest"
+  },
+  {
+   "at": "reconstructed",
+   "status": "success",
+   "points": 4096,
+   "note": "batch record rebuilt 13:04 BST after the first screen process was killed mid-write; points are in the npz and the manifest"
+  },
+  {
+   "at": "reconstructed",
+   "status": "success",
+   "points": 4096,
+   "note": "batch record rebuilt 13:04 BST after the first screen process was killed mid-write; points are in the npz and the manifest"
+  },
+  {
+   "at": "reconstructed",
+   "status": "success",
+   "points": 4096,
+   "note": "batch record rebuilt 13:04 BST after the first screen process was killed mid-write; points are in the npz and the manifest"
+  },
+  {
+   "at": "reconstructed",
+   "status": "success",
+   "points": 4096,
+   "note": "batch record rebuilt 13:04 BST after the first screen process was killed mid-write; points are in the npz and the manifest"
+  },
+  {
+   "at": "reconstructed",
+   "status": "success",
+   "points": 4096,
+   "note": "batch record rebuilt 13:04 BST after the first screen process was killed mid-write; points are in the npz and the manifest"
+  },
+  {
+   "at": "reconstructed",
+   "status": "success",
+   "points": 4096,
+   "note": "batch record rebuilt 13:04 BST after the first screen process was killed mid-write; points are in the npz and the manifest"
+  },
+  {
+   "at": "reconstructed",
+   "status": "success",
+   "points": 4096,
+   "note": "batch record rebuilt 13:04 BST after the first screen process was killed mid-write; points are in the npz and the manifest"
+  },
+  {
+   "at": "reconstructed",
+   "status": "success",
+   "points": 4096,
+   "note": "batch record rebuilt 13:04 BST after the first screen process was killed mid-write; points are in the npz and the manifest"
+  },
+  {
+   "at": "2026-09-13T12:05:18.167797+00:00",
+   "status": "failed",
+   "error": "ConnectTimeout",
+   "points": 4096
+  },
+  {
+   "at": "2026-09-13T12:08:34.977679+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4522705078125,
+   "gradient_seconds": 19.987130811961833,
+   "hessian_seconds": 25.58859359502094
+  },
+  {
+   "at": "2026-09-13T12:09:16.174938+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4512939453125,
+   "gradient_seconds": 19.03231182397576,
+   "hessian_seconds": 21.025540381029714
+  },
+  {
+   "at": "2026-09-13T12:09:58.910852+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45367431640625,
+   "gradient_seconds": 18.642957639996894,
+   "hessian_seconds": 23.017650846973993
+  },
+  {
+   "at": "2026-09-13T12:10:44.054806+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45172119140625,
+   "gradient_seconds": 19.361419115040917,
+   "hessian_seconds": 24.404333827958908
+  },
+  {
+   "at": "2026-09-13T12:11:27.068459+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4471435546875,
+   "gradient_seconds": 20.243242552969605,
+   "hessian_seconds": 21.567362965026405
+  },
+  {
+   "at": "2026-09-13T12:12:13.165842+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.446533203125,
+   "gradient_seconds": 20.70784425502643,
+   "hessian_seconds": 24.158156452991534
+  },
+  {
+   "at": "2026-09-13T12:12:55.236120+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.43939208984375,
+   "gradient_seconds": 19.17537709302269,
+   "hessian_seconds": 21.689577381010167
+  },
+  {
+   "at": "2026-09-13T12:13:32.648768+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45318603515625,
+   "gradient_seconds": 18.786570789001416,
+   "hessian_seconds": 17.254388679983094
+  },
+  {
+   "at": "2026-09-13T12:14:16.963474+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45281982421875,
+   "gradient_seconds": 20.26530383800855,
+   "hessian_seconds": 22.685087841993663
+  },
+  {
+   "at": "2026-09-13T12:15:02.052462+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.46356201171875,
+   "gradient_seconds": 18.95469923899509,
+   "hessian_seconds": 24.454554127005395
+  },
+  {
+   "at": "2026-09-13T12:15:48.899560+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44879150390625,
+   "gradient_seconds": 21.231326067005284,
+   "hessian_seconds": 24.270983724971302
+  },
+  {
+   "at": "2026-09-13T12:16:30.827458+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45538330078125,
+   "gradient_seconds": 20.384171209996566,
+   "hessian_seconds": 20.002916034020018
+  },
+  {
+   "at": "2026-09-13T12:17:14.165513+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45086669921875,
+   "gradient_seconds": 20.047668020008132,
+   "hessian_seconds": 21.522969875950366
+  },
+  {
+   "at": "2026-09-13T12:17:59.640415+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45343017578125,
+   "gradient_seconds": 20.508694399963133,
+   "hessian_seconds": 23.346473300014623
+  },
+  {
+   "at": "2026-09-13T12:18:39.586955+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45458984375,
+   "gradient_seconds": 20.759091970976442,
+   "hessian_seconds": 16.910488412017003
+  },
+  {
+   "at": "2026-09-13T12:19:24.424076+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45843505859375,
+   "gradient_seconds": 19.891959369007964,
+   "hessian_seconds": 22.84836979897227
+  },
+  {
+   "at": "2026-09-13T12:20:01.355598+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45916748046875,
+   "gradient_seconds": 18.48832918802509,
+   "hessian_seconds": 16.747867603960913
+  },
+  {
+   "at": "2026-09-13T12:20:38.852756+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45623779296875,
+   "gradient_seconds": 18.17989218403818,
+   "hessian_seconds": 17.542078438971657
+  },
+  {
+   "at": "2026-09-13T12:21:21.640171+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44622802734375,
+   "gradient_seconds": 18.28395804698812,
+   "hessian_seconds": 22.65635934198508
+  },
+  {
+   "at": "2026-09-13T12:22:05.784889+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45977783203125,
+   "gradient_seconds": 20.20735004096059,
+   "hessian_seconds": 21.818750430014916
+  },
+  {
+   "at": "2026-09-13T12:22:45.300857+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45159912109375,
+   "gradient_seconds": 18.556388912023976,
+   "hessian_seconds": 19.023399728001095
+  },
+  {
+   "at": "2026-09-13T12:23:28.633412+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44940185546875,
+   "gradient_seconds": 18.690546763013117,
+   "hessian_seconds": 22.71093269600533
+  },
+  {
+   "at": "2026-09-13T12:24:12.533321+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44976806640625,
+   "gradient_seconds": 22.716768537007738,
+   "hessian_seconds": 18.808164393005427
+  },
+  {
+   "at": "2026-09-13T12:24:52.561530+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45220947265625,
+   "gradient_seconds": 19.80242204904789,
+   "hessian_seconds": 18.261699901951943
+  },
+  {
+   "at": "2026-09-13T12:25:30.978651+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45428466796875,
+   "gradient_seconds": 18.98913831502432,
+   "hessian_seconds": 17.053831422992516
+  },
+  {
+   "at": "2026-09-13T12:26:12.137924+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4580078125,
+   "gradient_seconds": 18.690970975963864,
+   "hessian_seconds": 20.41286946204491
+  },
+  {
+   "at": "2026-09-13T12:26:58.623676+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4580078125,
+   "gradient_seconds": 19.120123443950433,
+   "hessian_seconds": 25.524883733014576
+  },
+  {
+   "at": "2026-09-13T12:27:44.613862+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45050048828125,
+   "gradient_seconds": 19.459290418948513,
+   "hessian_seconds": 24.487350506999064
+  },
+  {
+   "at": "2026-09-13T12:28:27.814735+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45733642578125,
+   "gradient_seconds": 18.179419599997345,
+   "hessian_seconds": 23.099514211004134
+  },
+  {
+   "at": "2026-09-13T12:29:14.089953+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45062255859375,
+   "gradient_seconds": 20.57453326997347,
+   "hessian_seconds": 23.459731962997466
+  },
+  {
+   "at": "2026-09-13T12:29:59.010491+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45233154296875,
+   "gradient_seconds": 18.07812408398604,
+   "hessian_seconds": 24.779588735022116
+  },
+  {
+   "at": "2026-09-13T12:30:36.829873+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45806884765625,
+   "gradient_seconds": 18.16994374198839,
+   "hessian_seconds": 17.369302387989592
+  },
+  {
+   "at": "2026-09-13T12:31:18.785361+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45257568359375,
+   "gradient_seconds": 21.16224150697235,
+   "hessian_seconds": 18.26243752904702
+  },
+  {
+   "at": "2026-09-13T12:32:08.849811+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45269775390625,
+   "gradient_seconds": 24.368938990985043,
+   "hessian_seconds": 22.95990742300637
+  },
+  {
+   "at": "2026-09-13T12:32:52.309402+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.453369140625,
+   "gradient_seconds": 21.657527236966416,
+   "hessian_seconds": 19.31090324302204
+  },
+  {
+   "at": "2026-09-13T12:33:35.964951+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45263671875,
+   "gradient_seconds": 17.370247112994548,
+   "hessian_seconds": 23.975700317998417
+  },
+  {
+   "at": "2026-09-13T12:34:14.085863+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.450927734375,
+   "gradient_seconds": 17.636087302002124,
+   "hessian_seconds": 18.163680577010382
+  },
+  {
+   "at": "2026-09-13T12:34:59.922066+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45892333984375,
+   "gradient_seconds": 19.857869140978437,
+   "hessian_seconds": 23.5446071770275
+  },
+  {
+   "at": "2026-09-13T12:35:41.797264+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.451904296875,
+   "gradient_seconds": 20.3579159299843,
+   "hessian_seconds": 18.983350990049075
+  },
+  {
+   "at": "2026-09-13T12:36:23.175078+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44317626953125,
+   "gradient_seconds": 20.04756230895873,
+   "hessian_seconds": 18.75256143399747
+  },
+  {
+   "at": "2026-09-13T12:37:01.967347+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45062255859375,
+   "gradient_seconds": 18.25997177301906,
+   "hessian_seconds": 17.922296550998
+  },
+  {
+   "at": "2026-09-13T12:37:45.929746+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45281982421875,
+   "gradient_seconds": 18.680481106974185,
+   "hessian_seconds": 22.661237952008378
+  },
+  {
+   "at": "2026-09-13T12:38:26.472206+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45001220703125,
+   "gradient_seconds": 18.75806790398201,
+   "hessian_seconds": 19.04185180302011
+  },
+  {
+   "at": "2026-09-13T12:39:12.810092+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4541015625,
+   "gradient_seconds": 21.06047133996617,
+   "hessian_seconds": 22.692538678005803
+  },
+  {
+   "at": "2026-09-13T12:40:02.950954+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4515380859375,
+   "gradient_seconds": 23.0544365249807,
+   "hessian_seconds": 24.142566918977536
+  },
+  {
+   "at": "2026-09-13T12:40:50.047939+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4522705078125,
+   "gradient_seconds": 23.55389776796801,
+   "hessian_seconds": 20.93359908403363
+  },
+  {
+   "at": "2026-09-13T12:41:37.266318+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.443603515625,
+   "gradient_seconds": 26.557407277985476,
+   "hessian_seconds": 17.852736069995444
+  },
+  {
+   "at": "2026-09-13T12:42:18.860599+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.453857421875,
+   "gradient_seconds": 19.772316836984828,
+   "hessian_seconds": 18.44691520399647
+  },
+  {
+   "at": "2026-09-13T12:43:06.872242+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.46124267578125,
+   "gradient_seconds": 23.291487442038488,
+   "hessian_seconds": 21.74089306400856
+  },
+  {
+   "at": "2026-09-13T12:43:53.289149+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.450439453125,
+   "gradient_seconds": 19.111553855007514,
+   "hessian_seconds": 24.359299933013972
+  },
+  {
+   "at": "2026-09-13T12:44:38.376676+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.459228515625,
+   "gradient_seconds": 19.5729844289599,
+   "hessian_seconds": 22.265373249014374
+  },
+  {
+   "at": "2026-09-13T12:45:28.589787+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4500732421875,
+   "gradient_seconds": 23.034854940022342,
+   "hessian_seconds": 23.740588126005605
+  },
+  {
+   "at": "2026-09-13T12:46:10.000333+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45745849609375,
+   "gradient_seconds": 19.206559307989664,
+   "hessian_seconds": 19.125555542996153
+  },
+  {
+   "at": "2026-09-13T12:46:50.356656+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4556884765625,
+   "gradient_seconds": 18.83226003102027,
+   "hessian_seconds": 18.444107624993194
+  },
+  {
+   "at": "2026-09-13T12:47:31.421188+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45074462890625,
+   "gradient_seconds": 20.832183178979903,
+   "hessian_seconds": 17.025369865004905
+  },
+  {
+   "at": "2026-09-13T12:48:17.318616+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45458984375,
+   "gradient_seconds": 20.885168123990297,
+   "hessian_seconds": 21.800985955051146
+  },
+  {
+   "at": "2026-09-13T12:48:58.578768+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4647216796875,
+   "gradient_seconds": 19.804852792003658,
+   "hessian_seconds": 18.13435930601554
+  },
+  {
+   "at": "2026-09-13T12:49:43.915362+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4549560546875,
+   "gradient_seconds": 19.273675256990828,
+   "hessian_seconds": 22.757512999989558
+  },
+  {
+   "at": "2026-09-13T12:50:29.505610+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.463623046875,
+   "gradient_seconds": 18.820118216972332,
+   "hessian_seconds": 23.58979256998282
+  },
+  {
+   "at": "2026-09-13T12:51:15.823894+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4510498046875,
+   "gradient_seconds": 19.233187763020396,
+   "hessian_seconds": 23.770530725014396
+  },
+  {
+   "at": "2026-09-13T12:52:00.363670+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44757080078125,
+   "gradient_seconds": 19.293318763026036,
+   "hessian_seconds": 21.96191034198273
+  },
+  {
+   "at": "2026-09-13T12:52:49.060929+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.450927734375,
+   "gradient_seconds": 19.16069835500093,
+   "hessian_seconds": 25.652135203999933
+  },
+  {
+   "at": "2026-09-13T12:53:29.064479+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45379638671875,
+   "gradient_seconds": 19.046876293956302,
+   "hessian_seconds": 17.551640557998326
+  },
+  {
+   "at": "2026-09-13T12:54:13.576572+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4522705078125,
+   "gradient_seconds": 21.217498900950886,
+   "hessian_seconds": 19.673325667041354
+  },
+  {
+   "at": "2026-09-13T12:55:00.837553+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4476318359375,
+   "gradient_seconds": 19.686151019996032,
+   "hessian_seconds": 23.976399172039237
+  },
+  {
+   "at": "2026-09-13T12:55:42.323552+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44873046875,
+   "gradient_seconds": 18.529112287040334,
+   "hessian_seconds": 19.52503036399139
+  },
+  {
+   "at": "2026-09-13T12:56:26.565796+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4549560546875,
+   "gradient_seconds": 23.466494522988796,
+   "hessian_seconds": 17.140721124014817
+  },
+  {
+   "at": "2026-09-13T12:57:08.759783+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44561767578125,
+   "gradient_seconds": 18.798619625973515,
+   "hessian_seconds": 19.092341062030755
+  },
+  {
+   "at": "2026-09-13T12:57:52.987324+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45123291015625,
+   "gradient_seconds": 20.755606883962173,
+   "hessian_seconds": 19.92494964704383
+  },
+  {
+   "at": "2026-09-13T12:58:40.420707+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45013427734375,
+   "gradient_seconds": 20.995391952979844,
+   "hessian_seconds": 22.99848974402994
+  },
+  {
+   "at": "2026-09-13T12:59:27.331608+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45330810546875,
+   "gradient_seconds": 20.091165268037003,
+   "hessian_seconds": 23.098063621961046
+  },
+  {
+   "at": "2026-09-13T13:00:14.244911+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44927978515625,
+   "gradient_seconds": 20.616200619959272,
+   "hessian_seconds": 22.721332521003205
+  },
+  {
+   "at": "2026-09-13T13:00:54.167598+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44677734375,
+   "gradient_seconds": 18.153379133960698,
+   "hessian_seconds": 18.023441305034794
+  },
+  {
+   "at": "2026-09-13T13:01:35.114067+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.452880859375,
+   "gradient_seconds": 17.724150346999522,
+   "hessian_seconds": 19.59130054997513
+  },
+  {
+   "at": "2026-09-13T13:02:19.677467+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45318603515625,
+   "gradient_seconds": 19.639926846022718,
+   "hessian_seconds": 21.10908293997636
+  },
+  {
+   "at": "2026-09-13T13:02:59.538145+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45257568359375,
+   "gradient_seconds": 18.452133559039794,
+   "hessian_seconds": 17.608375858981162
+  },
+  {
+   "at": "2026-09-13T13:03:46.661864+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45147705078125,
+   "gradient_seconds": 18.73356150201289,
+   "hessian_seconds": 23.718737570976373
+  },
+  {
+   "at": "2026-09-13T13:04:35.571588+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.460205078125,
+   "gradient_seconds": 19.498338116973173,
+   "hessian_seconds": 25.60704180598259
+  },
+  {
+   "at": "2026-09-13T13:05:23.566273+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45477294921875,
+   "gradient_seconds": 18.444780575984623,
+   "hessian_seconds": 24.960799126012716
+  },
+  {
+   "at": "2026-09-13T13:06:11.830518+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4595947265625,
+   "gradient_seconds": 18.054898208007216,
+   "hessian_seconds": 26.24309095396893
+  },
+  {
+   "at": "2026-09-13T13:06:56.082840+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45050048828125,
+   "gradient_seconds": 19.1421144179767,
+   "hessian_seconds": 21.091096431016922
+  },
+  {
+   "at": "2026-09-13T13:07:40.069899+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45074462890625,
+   "gradient_seconds": 19.131765241967514,
+   "hessian_seconds": 20.468865520029794
+  },
+  {
+   "at": "2026-09-13T13:08:22.576906+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4482421875,
+   "gradient_seconds": 18.499704070040025,
+   "hessian_seconds": 20.00684911495773
+  },
+  {
+   "at": "2026-09-13T13:09:04.449292+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45367431640625,
+   "gradient_seconds": 19.51306081400253,
+   "hessian_seconds": 18.225156744010746
+  },
+  {
+   "at": "2026-09-13T13:09:50.440291+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45025634765625,
+   "gradient_seconds": 23.47766865597805,
+   "hessian_seconds": 18.386022138991393
+  },
+  {
+   "at": "2026-09-13T13:10:34.111723+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45098876953125,
+   "gradient_seconds": 18.791205874003936,
+   "hessian_seconds": 20.442732722964138
+  },
+  {
+   "at": "2026-09-13T13:11:14.777560+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45159912109375,
+   "gradient_seconds": 18.479035510972608,
+   "hessian_seconds": 18.24784616101533
+  },
+  {
+   "at": "2026-09-13T13:12:03.687450+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45037841796875,
+   "gradient_seconds": 21.594673940970097,
+   "hessian_seconds": 23.145262146019377
+  },
+  {
+   "at": "2026-09-13T13:12:44.697772+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4503173828125,
+   "gradient_seconds": 19.065360973996576,
+   "hessian_seconds": 17.77200266701402
+  },
+  {
+   "at": "2026-09-13T13:13:27.532846+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4534912109375,
+   "gradient_seconds": 20.262017368979286,
+   "hessian_seconds": 18.486271339992527
+  },
+  {
+   "at": "2026-09-13T13:14:19.272375+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4493408203125,
+   "gradient_seconds": 20.850020646990743,
+   "hessian_seconds": 25.373434895009268
+  },
+  {
+   "at": "2026-09-13T13:15:02.962085+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4561767578125,
+   "gradient_seconds": 21.562501006992534,
+   "hessian_seconds": 17.618193091009744
+  },
+  {
+   "at": "2026-09-13T13:15:43.296424+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44305419921875,
+   "gradient_seconds": 18.314998654997908,
+   "hessian_seconds": 17.760381680040155
+  },
+  {
+   "at": "2026-09-13T13:16:27.318685+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45452880859375,
+   "gradient_seconds": 17.988822706975043,
+   "hessian_seconds": 21.275386598019395
+  },
+  {
+   "at": "2026-09-13T13:17:11.132239+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.457275390625,
+   "gradient_seconds": 20.380800693004858,
+   "hessian_seconds": 18.49433907098137
+  },
+  {
+   "at": "2026-09-13T13:17:54.401248+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.454345703125,
+   "gradient_seconds": 19.28022069198778,
+   "hessian_seconds": 19.38233593100449
+  },
+  {
+   "at": "2026-09-13T13:18:38.092462+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45745849609375,
+   "gradient_seconds": 21.79387403704459,
+   "hessian_seconds": 17.16446573397843
+  },
+  {
+   "at": "2026-09-13T13:19:26.925231+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4576416015625,
+   "gradient_seconds": 18.764034353021998,
+   "hessian_seconds": 25.452618555980735
+  },
+  {
+   "at": "2026-09-13T13:20:17.482231+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44818115234375,
+   "gradient_seconds": 26.267201856011525,
+   "hessian_seconds": 19.585438194975723
+  },
+  {
+   "at": "2026-09-13T13:21:04.696610+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45806884765625,
+   "gradient_seconds": 25.351211412984412,
+   "hessian_seconds": 17.087745247001294
+  },
+  {
+   "at": "2026-09-13T13:21:48.565507+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45355224609375,
+   "gradient_seconds": 20.750784692005254,
+   "hessian_seconds": 17.799553103977814
+  },
+  {
+   "at": "2026-09-13T13:30:48.487545+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4505615234375,
+   "gradient_seconds": 21.470550458005164,
+   "hessian_seconds": 23.4666924039484
+  },
+  {
+   "at": "2026-09-13T13:31:33.149569+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45184326171875,
+   "gradient_seconds": 20.235091701033525,
+   "hessian_seconds": 19.2417441449943
+  },
+  {
+   "at": "2026-09-13T13:32:24.198679+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.453369140625,
+   "gradient_seconds": 20.04929609701503,
+   "hessian_seconds": 26.025746864965186
+  },
+  {
+   "at": "2026-09-13T13:33:12.707817+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4586181640625,
+   "gradient_seconds": 19.061036813014653,
+   "hessian_seconds": 24.37562175100902
+  },
+  {
+   "at": "2026-09-13T13:34:01.758909+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4559326171875,
+   "gradient_seconds": 18.925858879985753,
+   "hessian_seconds": 25.043799403996672
+  },
+  {
+   "at": "2026-09-13T13:34:52.829757+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4588623046875,
+   "gradient_seconds": 28.151171484962106,
+   "hessian_seconds": 17.52458788099466
+  },
+  {
+   "at": "2026-09-13T13:35:44.422060+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.46051025390625,
+   "gradient_seconds": 19.184852314007003,
+   "hessian_seconds": 27.193723608972505
+  },
+  {
+   "at": "2026-09-13T13:36:31.787077+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4522705078125,
+   "gradient_seconds": 20.388186766998842,
+   "hessian_seconds": 22.142007978982292
+  },
+  {
+   "at": "2026-09-13T13:37:17.110366+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4532470703125,
+   "gradient_seconds": 22.272748904011678,
+   "hessian_seconds": 17.92407953098882
+  },
+  {
+   "at": "2026-09-13T13:38:02.022732+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45208740234375,
+   "gradient_seconds": 21.435379408998415,
+   "hessian_seconds": 18.321547148982063
+  },
+  {
+   "at": "2026-09-13T13:38:45.738834+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4510498046875,
+   "gradient_seconds": 20.80265434703324,
+   "hessian_seconds": 17.76044293900486
+  },
+  {
+   "at": "2026-09-13T13:39:29.236174+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44976806640625,
+   "gradient_seconds": 20.625034853001125,
+   "hessian_seconds": 17.320184059033636
+  },
+  {
+   "at": "2026-09-13T13:40:12.544843+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45159912109375,
+   "gradient_seconds": 20.00231765100034,
+   "hessian_seconds": 17.742327112995554
+  },
+  {
+   "at": "2026-09-13T13:40:56.561494+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45526123046875,
+   "gradient_seconds": 19.001123794005252,
+   "hessian_seconds": 19.57937380601652
+  },
+  {
+   "at": "2026-09-13T13:41:39.552499+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45001220703125,
+   "gradient_seconds": 19.626798994024284,
+   "hessian_seconds": 17.931700546992943
+  },
+  {
+   "at": "2026-09-13T13:42:28.512281+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44927978515625,
+   "gradient_seconds": 22.54915286100004,
+   "hessian_seconds": 20.976909634948242
+  },
+  {
+   "at": "2026-09-13T13:43:16.919257+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.454833984375,
+   "gradient_seconds": 18.400611018005293,
+   "hessian_seconds": 24.404608393961098
+  },
+  {
+   "at": "2026-09-13T13:43:59.738361+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44842529296875,
+   "gradient_seconds": 21.174118096008897,
+   "hessian_seconds": 16.272862636018544
+  },
+  {
+   "at": "2026-09-13T13:45:10.745186+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45648193359375,
+   "gradient_seconds": 20.672609949018806,
+   "hessian_seconds": 44.25781768799061
+  },
+  {
+   "at": "2026-09-13T13:45:58.054585+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45037841796875,
+   "gradient_seconds": 22.26278627803549,
+   "hessian_seconds": 18.741193521942478
+  },
+  {
+   "at": "2026-09-13T13:46:43.966527+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45269775390625,
+   "gradient_seconds": 19.79544142697705,
+   "hessian_seconds": 19.258630766998976
+  },
+  {
+   "at": "2026-09-13T13:47:37.133222+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4549560546875,
+   "gradient_seconds": 21.91781183501007,
+   "hessian_seconds": 24.262442246021237
+  },
+  {
+   "at": "2026-09-13T13:48:21.131136+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4508056640625,
+   "gradient_seconds": 19.473545479995664,
+   "hessian_seconds": 18.33465802698629
+  },
+  {
+   "at": "2026-09-13T13:49:08.207246+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4571533203125,
+   "gradient_seconds": 20.217705420043785,
+   "hessian_seconds": 20.92856078897603
+  },
+  {
+   "at": "2026-09-13T13:49:59.405111+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45391845703125,
+   "gradient_seconds": 18.876263809972443,
+   "hessian_seconds": 25.219915198977105
+  },
+  {
+   "at": "2026-09-13T13:50:44.228274+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.46051025390625,
+   "gradient_seconds": 19.888637394004036,
+   "hessian_seconds": 18.642536163970362
+  },
+  {
+   "at": "2026-09-13T13:51:26.638748+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4505615234375,
+   "gradient_seconds": 18.579397213004995,
+   "hessian_seconds": 17.347589592041913
+  },
+  {
+   "at": "2026-09-13T13:52:13.138844+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.449462890625,
+   "gradient_seconds": 22.289210311020724,
+   "hessian_seconds": 17.138017482997384
+  },
+  {
+   "at": "2026-09-13T13:53:01.695845+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4503173828125,
+   "gradient_seconds": 21.33689047896769,
+   "hessian_seconds": 20.825178825994954
+  },
+  {
+   "at": "2026-09-13T13:53:45.297376+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4537353515625,
+   "gradient_seconds": 17.770901690993924,
+   "hessian_seconds": 19.31578228197759
+  },
+  {
+   "at": "2026-09-13T13:54:31.663657+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4493408203125,
+   "gradient_seconds": 18.394837978994474,
+   "hessian_seconds": 20.297439183981624
+  },
+  {
+   "at": "2026-09-13T13:55:26.016296+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4581298828125,
+   "gradient_seconds": 20.57764228997985,
+   "hessian_seconds": 26.572442981007043
+  },
+  {
+   "at": "2026-09-13T13:56:21.852309+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45123291015625,
+   "gradient_seconds": 24.45271020504879,
+   "hessian_seconds": 24.10957915399922
+  },
+  {
+   "at": "2026-09-13T13:57:03.678183+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.455322265625,
+   "gradient_seconds": 18.070895940007176,
+   "hessian_seconds": 17.649689799000043
+  },
+  {
+   "at": "2026-09-13T13:57:48.954097+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4580078125,
+   "gradient_seconds": 19.227986239013262,
+   "hessian_seconds": 18.109964325034525
+  },
+  {
+   "at": "2026-09-13T13:58:32.815869+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4534912109375,
+   "gradient_seconds": 20.312298131000716,
+   "hessian_seconds": 17.168861155048944
+  },
+  {
+   "at": "2026-09-13T13:59:24.108402+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.451171875,
+   "gradient_seconds": 20.280488324991893,
+   "hessian_seconds": 24.431473601027392
+  },
+  {
+   "at": "2026-09-13T14:00:16.280914+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4547119140625,
+   "gradient_seconds": 20.346050547028426,
+   "hessian_seconds": 25.003784889995586
+  },
+  {
+   "at": "2026-09-13T14:01:04.179626+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.442626953125,
+   "gradient_seconds": 17.75509803200839,
+   "hessian_seconds": 24.294989117013756
+  },
+  {
+   "at": "2026-09-13T14:01:54.832226+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45086669921875,
+   "gradient_seconds": 18.65897536202101,
+   "hessian_seconds": 24.914866716018878
+  },
+  {
+   "at": "2026-09-13T14:02:47.558511+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45166015625,
+   "gradient_seconds": 17.907584904984105,
+   "hessian_seconds": 28.214863203000277
+  },
+  {
+   "at": "2026-09-13T14:03:36.897855+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45147705078125,
+   "gradient_seconds": 20.910705787013285,
+   "hessian_seconds": 21.733115188020747
+  },
+  {
+   "at": "2026-09-13T14:04:21.998505+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44989013671875,
+   "gradient_seconds": 18.76778685802128,
+   "hessian_seconds": 19.73920732695842
+  },
+  {
+   "at": "2026-09-13T14:05:10.144849+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45489501953125,
+   "gradient_seconds": 21.649437749001663,
+   "hessian_seconds": 19.187345475016627
+  },
+  {
+   "at": "2026-09-13T14:05:55.226178+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4521484375,
+   "gradient_seconds": 18.259115980996285,
+   "hessian_seconds": 20.17967086995486
+  },
+  {
+   "at": "2026-09-13T14:06:40.888140+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45159912109375,
+   "gradient_seconds": 19.112601584987715,
+   "hessian_seconds": 19.414127526979428
+  },
+  {
+   "at": "2026-09-13T14:07:31.863963+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44921875,
+   "gradient_seconds": 26.387807908002287,
+   "hessian_seconds": 17.00311667798087
+  },
+  {
+   "at": "2026-09-13T14:08:23.390782+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44110107421875,
+   "gradient_seconds": 19.72564083902398,
+   "hessian_seconds": 24.95624697796302
+  },
+  {
+   "at": "2026-09-13T14:09:10.338663+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.447509765625,
+   "gradient_seconds": 20.47701978299301,
+   "hessian_seconds": 19.37874139699852
+  },
+  {
+   "at": "2026-09-13T14:10:05.586532+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.450439453125,
+   "gradient_seconds": 23.214081231039017,
+   "hessian_seconds": 24.960740397975314
+  },
+  {
+   "at": "2026-09-13T14:11:02.315474+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45306396484375,
+   "gradient_seconds": 18.467273021989968,
+   "hessian_seconds": 31.485522593022324
+  },
+  {
+   "at": "2026-09-13T14:11:55.056654+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45379638671875,
+   "gradient_seconds": 18.068668249004986,
+   "hessian_seconds": 26.902930028969422
+  },
+  {
+   "at": "2026-09-13T14:12:40.594647+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44970703125,
+   "gradient_seconds": 20.054962955997325,
+   "hessian_seconds": 18.52358268201351
+  },
+  {
+   "at": "2026-09-13T14:13:36.175787+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44635009765625,
+   "gradient_seconds": 22.746954522037413,
+   "hessian_seconds": 25.524717243970372
+  },
+  {
+   "at": "2026-09-13T14:14:25.999522+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4564208984375,
+   "gradient_seconds": 18.387066399038304,
+   "hessian_seconds": 24.321064674004447
+  },
+  {
+   "at": "2026-09-13T14:15:14.416125+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45050048828125,
+   "gradient_seconds": 18.879246172960848,
+   "hessian_seconds": 22.35872251604451
+  },
+  {
+   "at": "2026-09-13T14:16:03.718237+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4521484375,
+   "gradient_seconds": 19.034642677986994,
+   "hessian_seconds": 22.9269573839847
+  },
+  {
+   "at": "2026-09-13T14:16:50.023182+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44866943359375,
+   "gradient_seconds": 20.452657424029894,
+   "hessian_seconds": 17.737046505964827
+  },
+  {
+   "at": "2026-09-13T14:17:37.993159+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45343017578125,
+   "gradient_seconds": 22.042530574952252,
+   "hessian_seconds": 18.553093268012162
+  },
+  {
+   "at": "2026-09-13T14:17:47.434544+00:00",
+   "status": "failed",
+   "error": "ConnectionError",
+   "points": 4096
+  },
+  {
+   "at": "2026-09-13T14:19:03.524866+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45751953125,
+   "gradient_seconds": 21.779093480028678,
+   "hessian_seconds": 21.44107229897054
+  },
+  {
+   "at": "2026-09-13T14:19:48.919882+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45458984375,
+   "gradient_seconds": 19.34147635498084,
+   "hessian_seconds": 18.53150512999855
+  },
+  {
+   "at": "2026-09-13T14:20:38.258864+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44970703125,
+   "gradient_seconds": 21.093347550020553,
+   "hessian_seconds": 20.1103387150215
+  },
+  {
+   "at": "2026-09-13T14:21:25.604528+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.455810546875,
+   "gradient_seconds": 18.099170148023404,
+   "hessian_seconds": 22.259219578001648
+  },
+  {
+   "at": "2026-09-13T14:22:17.834345+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45623779296875,
+   "gradient_seconds": 24.840599722985644,
+   "hessian_seconds": 18.448474394041114
+  },
+  {
+   "at": "2026-09-13T14:23:08.138458+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45587158203125,
+   "gradient_seconds": 20.944906389981043,
+   "hessian_seconds": 18.44574797601672
+  },
+  {
+   "at": "2026-09-13T14:23:55.267374+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44500732421875,
+   "gradient_seconds": 20.169365494977683,
+   "hessian_seconds": 18.148580661043525
+  },
+  {
+   "at": "2026-09-13T14:24:47.984401+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45269775390625,
+   "gradient_seconds": 20.689494451973587,
+   "hessian_seconds": 23.187523360014893
+  },
+  {
+   "at": "2026-09-13T14:25:39.809219+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44830322265625,
+   "gradient_seconds": 23.305701122037135,
+   "hessian_seconds": 18.241287757991813
+  },
+  {
+   "at": "2026-09-13T14:26:28.602610+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45294189453125,
+   "gradient_seconds": 21.57593607000308,
+   "hessian_seconds": 19.0979046850116
+  },
+  {
+   "at": "2026-09-13T14:27:19.884204+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45098876953125,
+   "gradient_seconds": 23.780581288039684,
+   "hessian_seconds": 18.8532962029567
+  },
+  {
+   "at": "2026-09-13T14:28:05.566892+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.457763671875,
+   "gradient_seconds": 19.773617039027158,
+   "hessian_seconds": 18.03642243699869
+  },
+  {
+   "at": "2026-09-13T14:28:53.334643+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4517822265625,
+   "gradient_seconds": 22.305188774014823,
+   "hessian_seconds": 18.082270638959017
+  },
+  {
+   "at": "2026-09-13T14:29:42.082364+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4510498046875,
+   "gradient_seconds": 21.533242992009036,
+   "hessian_seconds": 19.753909613995347
+  },
+  {
+   "at": "2026-09-13T14:30:34.880285+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.453857421875,
+   "gradient_seconds": 20.207927440991625,
+   "hessian_seconds": 21.123265546979383
+  },
+  {
+   "at": "2026-09-13T14:31:36.554706+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44805908203125,
+   "gradient_seconds": 28.8210265969974,
+   "hessian_seconds": 24.837249900971074
+  },
+  {
+   "at": "2026-09-13T14:32:24.165289+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45635986328125,
+   "gradient_seconds": 20.84739106701454,
+   "hessian_seconds": 18.356027696980163
+  },
+  {
+   "at": "2026-09-13T14:32:33.650577+00:00",
+   "status": "failed",
+   "error": "ConnectionError",
+   "points": 4096
+  },
+  {
+   "at": "2026-09-13T14:34:18.427687+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45294189453125,
+   "gradient_seconds": 22.900437019008677,
+   "hessian_seconds": 19.269930394017138
+  },
+  {
+   "at": "2026-09-13T14:35:05.457296+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45086669921875,
+   "gradient_seconds": 20.481769211008213,
+   "hessian_seconds": 17.861383506038692
+  },
+  {
+   "at": "2026-09-13T14:35:14.699699+00:00",
+   "status": "failed",
+   "error": "ConnectionError",
+   "points": 4096
+  },
+  {
+   "at": "2026-09-13T14:37:27.401486+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4517822265625,
+   "gradient_seconds": 20.97280857502483,
+   "hessian_seconds": 18.485091129958164
+  },
+  {
+   "at": "2026-09-13T14:38:18.091645+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45367431640625,
+   "gradient_seconds": 19.19109638198279,
+   "hessian_seconds": 22.789155387028586
+  },
+  {
+   "at": "2026-09-13T14:39:09.387909+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44677734375,
+   "gradient_seconds": 19.027054025034886,
+   "hessian_seconds": 24.14311042497866
+  },
+  {
+   "at": "2026-09-13T14:40:02.668793+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4534912109375,
+   "gradient_seconds": 20.798450250003953,
+   "hessian_seconds": 25.227565318986308
+  },
+  {
+   "at": "2026-09-13T14:40:52.267591+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45697021484375,
+   "gradient_seconds": 19.36016447399743,
+   "hessian_seconds": 21.187805060006212
+  },
+  {
+   "at": "2026-09-13T14:41:47.605209+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4468994140625,
+   "gradient_seconds": 19.202117852051742,
+   "hessian_seconds": 27.564535602985416
+  },
+  {
+   "at": "2026-09-13T14:42:44.639806+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4510498046875,
+   "gradient_seconds": 22.846308160980698,
+   "hessian_seconds": 25.51827319303993
+  },
+  {
+   "at": "2026-09-13T14:43:36.683648+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45062255859375,
+   "gradient_seconds": 23.892921309976373,
+   "hessian_seconds": 20.084172943024896
+  },
+  {
+   "at": "2026-09-13T14:43:54.599205+00:00",
+   "status": "failed",
+   "error": "ConnectionError",
+   "points": 4096
+  },
+  {
+   "at": "2026-09-13T14:46:44.340210+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.450927734375,
+   "gradient_seconds": 25.52091951103648,
+   "hessian_seconds": 21.217885656980798
+  },
+  {
+   "at": "2026-09-13T14:47:34.217583+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44775390625,
+   "gradient_seconds": 19.276293232978787,
+   "hessian_seconds": 22.491360470012296
+  },
+  {
+   "at": "2026-09-13T14:48:22.298472+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4515380859375,
+   "gradient_seconds": 19.434774855035357,
+   "hessian_seconds": 21.022178793966305
+  },
+  {
+   "at": "2026-09-13T14:49:10.795255+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44952392578125,
+   "gradient_seconds": 20.6871491339989,
+   "hessian_seconds": 19.444877919973806
+  },
+  {
+   "at": "2026-09-13T14:49:59.629200+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4525146484375,
+   "gradient_seconds": 19.823844263970386,
+   "hessian_seconds": 19.060038438008633
+  },
+  {
+   "at": "2026-09-13T14:50:47.425507+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45098876953125,
+   "gradient_seconds": 18.745969111972954,
+   "hessian_seconds": 20.632490378979128
+  },
+  {
+   "at": "2026-09-13T14:51:43.462951+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45269775390625,
+   "gradient_seconds": 22.777936818019953,
+   "hessian_seconds": 24.795383634977043
+  },
+  {
+   "at": "2026-09-13T14:52:30.215293+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44854736328125,
+   "gradient_seconds": 20.15931672800798,
+   "hessian_seconds": 17.67368569597602
+  },
+  {
+   "at": "2026-09-13T14:53:20.109138+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45208740234375,
+   "gradient_seconds": 22.914211495954078,
+   "hessian_seconds": 17.608350875030737
+  },
+  {
+   "at": "2026-09-13T14:54:08.347744+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45550537109375,
+   "gradient_seconds": 18.84990418201778,
+   "hessian_seconds": 20.819147785019595
+  },
+  {
+   "at": "2026-09-13T14:54:57.466731+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4503173828125,
+   "gradient_seconds": 21.353022233000956,
+   "hessian_seconds": 18.689676751964726
+  },
+  {
+   "at": "2026-09-13T14:55:43.168500+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45574951171875,
+   "gradient_seconds": 18.643045549979433,
+   "hessian_seconds": 18.464032392017543
+  },
+  {
+   "at": "2026-09-13T14:56:31.941190+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4501953125,
+   "gradient_seconds": 21.029223736026324,
+   "hessian_seconds": 19.213390223972965
+  },
+  {
+   "at": "2026-09-13T14:57:21.891537+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.451416015625,
+   "gradient_seconds": 20.07708838803228,
+   "hessian_seconds": 20.309821872971952
+  },
+  {
+   "at": "2026-09-13T14:58:11.425873+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4501953125,
+   "gradient_seconds": 22.874407640018035,
+   "hessian_seconds": 18.105303050018847
+  },
+  {
+   "at": "2026-09-13T14:58:57.579930+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44586181640625,
+   "gradient_seconds": 20.003896596026607,
+   "hessian_seconds": 16.73864916700404
+  },
+  {
+   "at": "2026-09-13T14:59:43.979217+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4566650390625,
+   "gradient_seconds": 18.832344381022267,
+   "hessian_seconds": 19.37494109099498
+  },
+  {
+   "at": "2026-09-13T14:59:53.479666+00:00",
+   "status": "failed",
+   "error": "ConnectionError",
+   "points": 4096
+  },
+  {
+   "at": "2026-09-13T15:03:04.744461+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45111083984375,
+   "gradient_seconds": 18.918483257992193,
+   "hessian_seconds": 19.629732896981295
+  },
+  {
+   "at": "2026-09-13T15:03:53.761859+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45697021484375,
+   "gradient_seconds": 18.88501853798516,
+   "hessian_seconds": 21.245217795018107
+  },
+  {
+   "at": "2026-09-13T15:04:38.491897+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44891357421875,
+   "gradient_seconds": 18.653076642018277,
+   "hessian_seconds": 17.663994337024633
+  },
+  {
+   "at": "2026-09-13T15:05:25.809366+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.451171875,
+   "gradient_seconds": 19.489198759023566,
+   "hessian_seconds": 17.874275584996212
+  },
+  {
+   "at": "2026-09-13T15:06:13.825401+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.457275390625,
+   "gradient_seconds": 20.77054475195473,
+   "hessian_seconds": 18.36636422999436
+  },
+  {
+   "at": "2026-09-13T15:07:01.847681+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44866943359375,
+   "gradient_seconds": 18.481046847009566,
+   "hessian_seconds": 19.256175996968523
+  },
+  {
+   "at": "2026-09-13T15:07:49.212558+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45050048828125,
+   "gradient_seconds": 18.921191942004953,
+   "hessian_seconds": 18.76294666295871
+  },
+  {
+   "at": "2026-09-13T15:08:38.357231+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.461181640625,
+   "gradient_seconds": 21.949699004995637,
+   "hessian_seconds": 17.514938753971364
+  },
+  {
+   "at": "2026-09-13T15:09:25.078436+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45819091796875,
+   "gradient_seconds": 18.489175499009434,
+   "hessian_seconds": 19.018208829977084
+  },
+  {
+   "at": "2026-09-13T15:10:19.014639+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44927978515625,
+   "gradient_seconds": 20.78700218698941,
+   "hessian_seconds": 23.599031418038066
+  },
+  {
+   "at": "2026-09-13T15:11:09.578641+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45318603515625,
+   "gradient_seconds": 19.653211822966114,
+   "hessian_seconds": 22.17329692898784
+  },
+  {
+   "at": "2026-09-13T15:12:07.387175+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4547119140625,
+   "gradient_seconds": 22.951713142043445,
+   "hessian_seconds": 23.944171531009488
+  },
+  {
+   "at": "2026-09-13T15:13:09.677342+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4473876953125,
+   "gradient_seconds": 22.282154287968297,
+   "hessian_seconds": 29.000396403018385
+  },
+  {
+   "at": "2026-09-13T15:14:08.950246+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44915771484375,
+   "gradient_seconds": 26.14745965099428,
+   "hessian_seconds": 21.202446326962672
+  },
+  {
+   "at": "2026-09-13T15:15:00.202602+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44903564453125,
+   "gradient_seconds": 23.339109647029545,
+   "hessian_seconds": 17.62330811098218
+  },
+  {
+   "at": "2026-09-13T15:15:47.534781+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4534912109375,
+   "gradient_seconds": 19.24153987702448,
+   "hessian_seconds": 18.204035017988645
+  },
+  {
+   "at": "2026-09-13T15:15:57.186187+00:00",
+   "status": "failed",
+   "error": "ConnectionError",
+   "points": 4096
+  },
+  {
+   "at": "2026-09-13T15:19:41.669223+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44854736328125,
+   "gradient_seconds": 20.63852772495011,
+   "hessian_seconds": 20.728859002003446
+  },
+  {
+   "at": "2026-09-13T15:19:51.150656+00:00",
+   "status": "failed",
+   "error": "ConnectionError",
+   "points": 4096
+  },
+  {
+   "at": "2026-09-13T15:24:01.834180+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45550537109375,
+   "gradient_seconds": 19.691014498996083,
+   "hessian_seconds": 17.95089513104176
+  },
+  {
+   "at": "2026-09-13T15:24:57.859473+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4476318359375,
+   "gradient_seconds": 21.503105506999418,
+   "hessian_seconds": 24.69439182797214
+  },
+  {
+   "at": "2026-09-13T15:25:45.932525+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4556884765625,
+   "gradient_seconds": 18.63374100602232,
+   "hessian_seconds": 19.555212947016116
+  },
+  {
+   "at": "2026-09-13T15:26:34.707318+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4512939453125,
+   "gradient_seconds": 20.05238103598822,
+   "hessian_seconds": 18.868269069003873
+  },
+  {
+   "at": "2026-09-13T15:27:25.378671+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4541015625,
+   "gradient_seconds": 20.11985321698012,
+   "hessian_seconds": 20.300198427052237
+  },
+  {
+   "at": "2026-09-13T15:28:18.742278+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4462890625,
+   "gradient_seconds": 21.591105501982383,
+   "hessian_seconds": 19.91137923701899
+  },
+  {
+   "at": "2026-09-13T15:29:09.601240+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.44818115234375,
+   "gradient_seconds": 22.00246894400334,
+   "hessian_seconds": 17.383382493979298
+  },
+  {
+   "at": "2026-09-13T15:30:06.202868+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.450927734375,
+   "gradient_seconds": 21.66813860804541,
+   "hessian_seconds": 24.585841419000644
+  },
+  {
+   "at": "2026-09-13T15:30:54.794613+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4571533203125,
+   "gradient_seconds": 20.603077967010904,
+   "hessian_seconds": 18.575598102994263
+  },
+  {
+   "at": "2026-09-13T15:31:48.885329+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.45208740234375,
+   "gradient_seconds": 22.58169404702494,
+   "hessian_seconds": 21.68040873296559
+  },
+  {
+   "at": "2026-09-13T15:32:35.543078+00:00",
+   "status": "success",
+   "points": 4096,
+   "eligibility_fraction_of_raw_draw": 0.4527587890625,
+   "gradient_seconds": 18.633218554023188,
+   "hessian_seconds": 17.602434141968843
+  }
+ ],
+ "points_total": 1056768,
+ "K_S_sample_mean_over_identity": 0.8209050042985256,
+ "bins": [
+  {
+   "bin": "[0,1)",
+   "count": 818156,
+   "fraction": 0.7742058805717055
+  },
+  {
+   "bin": "[1,2)",
+   "count": 142423,
+   "fraction": 0.13477224897044573
+  },
+  {
+   "bin": "[2,4)",
+   "count": 67458,
+   "fraction": 0.06383425690406977
+  },
+  {
+   "bin": "[4,8)",
+   "count": 22575,
+   "fraction": 0.0213623046875
+  },
+  {
+   "bin": "[8,16)",
+   "count": 5154,
+   "fraction": 0.004877134811046512
+  },
+  {
+   "bin": ">=16",
+   "count": 1002,
+   "fraction": 0.0009481740552325581
+  }
+ ],
+ "tiles_touched": 577,
+ "all_points_eligible": true
+}

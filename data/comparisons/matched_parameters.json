@@ -1,0 +1,316 @@
+{
+ "description": "settings of code/matched_comparison.py: cells and support, primary contrast, published values reproduced first (replay_gate), diagnostics D1-D6, secondary analyses S1-S6 and the A/A calibration, the statistic ladder (R1a), the same-point comparisons (R1b, R1c: bootstrap settings also used by code/same_point_pool.py) and the signed budget (O1)",
+ "cells": {
+  "fine_K_edges": [
+   0,
+   0.25,
+   0.5,
+   1,
+   2,
+   4,
+   8,
+   16,
+   "inf"
+  ],
+  "Z_edges": [
+   0,
+   0.5,
+   1,
+   2,
+   4,
+   8,
+   16,
+   "inf"
+  ],
+  "cell_index": "ik*7 + iz",
+  "weak_cells": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "support_rule": {
+   "min_pooled_count": 20000,
+   "min_cubes": 3,
+   "min_points_per_cube": 2000,
+   "applies_to": "each arm separately"
+  },
+  "support_weak_cells_from_counts": [
+   0,
+   1,
+   2,
+   3,
+   7,
+   8,
+   9,
+   10,
+   14,
+   15,
+   16,
+   17,
+   18
+  ],
+  "support_weak_dns_volume_fraction": 0.9954847533224156
+ },
+ "primary": {
+  "estimand": "Delta_std = R_med^DNS(S) - R_med^{MLM standardised to DNS (K,Z) composition}(S)",
+  "lambda": 0.5,
+  "crossing": "first, linear in R",
+  "censoring": {
+   "left": [
+    0,
+    2.22
+   ],
+   "right": [
+    17.76,
+    null
+   ]
+  },
+  "seed": 26092401,
+  "draws": 2000,
+  "interval": "95% percentile (numpy linear) of admissible bounds",
+  "threshold_eta": 0.95,
+  "decision_order": [
+   "REVERSED: upper<0",
+   "PERSISTS: lower>0 and point>=0.95",
+   "REDUCED: lower>0 and point<0.95",
+   "EXPLAINED: lower<=0 and upper<0.95",
+   "UNRESOLVED: lower<=0 and upper>=0.95"
+  ]
+ },
+ "replay_gate": {
+  "seed": 26092121,
+  "draws": 1000,
+  "tolerance_eta": 1e-06,
+  "published": {
+   "dns_weak": [
+    13.023854585948893,
+    12.239782425255832,
+    13.995982259235996
+   ],
+   "mlm_weak": [
+    11.082631360807733,
+    10.733343648124443,
+    11.492244344051397
+   ],
+   "contrast": [
+    1.9412232251411599,
+    1.215065876170513,
+    2.744293029198502
+   ],
+   "ten_cube_contrasts": {
+    "mlm": [
+     2.748,
+     1.25,
+     4.49
+    ],
+    "mlm_gen4": [
+     2.561,
+     1.07,
+     4.4
+    ],
+    "mlm_tau0p3": [
+     2.559,
+     1.18,
+     4.19
+    ],
+    "mlm_tau1p2": [
+     2.433,
+     0.78,
+     4.3
+    ]
+   }
+  }
+ },
+ "diagnostics": {
+  "D1": {
+   "cubes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "constructions": [
+    "mlm",
+    "mlm_gen4",
+    "mlm_tau0p3",
+    "mlm_tau1p2"
+   ],
+   "pass": "all four points > 0 and none < 0.5 x adopted 10-cube estimate",
+   "seed": 26092401,
+   "draws": 2000
+  },
+  "D2": {
+   "min_points_per_cell_per_cube": 500,
+   "min_cube_coverage_of_dns_weak_volume": 0.9,
+   "covariates": [
+    "ln gradvar_over_parent",
+    "ln (MLM mean K / DNS mean K)"
+   ],
+   "seed": 26092402,
+   "draws": 2000,
+   "pass": "intercept lower bound > 0 under both covariates",
+   "explained": "under either covariate: intercept interval includes 0 while slope interval excludes 0"
+  },
+  "D3": {
+   "radii_eta": [
+    8.88,
+    11.1,
+    13.32
+   ],
+   "radius_indices": [
+    3,
+    4,
+    5
+   ],
+   "tolerance": 0.02,
+   "pass": "each paired interval includes 0 or lies within +-0.02"
+  },
+  "D4": {
+   "flag_weight": 0.1,
+   "flag_decades": 0.1,
+   "beta_K": -0.26,
+   "beta_Z": -0.22,
+   "adjusted": "Delta_adj = R_D - R_M* exp(sum_c w_c ln10 [beta_K (muD_K - muM_K) + beta_Z (muD_Z - muM_Z)])",
+   "collapse_variable": "AA",
+   "coverage": 0.8
+  },
+  "D5": {
+   "ratio_band": [
+    0.5,
+    1.5
+   ],
+   "interference_predictors": [
+    "ball_2p22",
+    "ball_4p44"
+   ]
+  },
+  "D6": {
+   "alpha": 0.7,
+   "bp_bands": [
+    0,
+    0.5,
+    1,
+    2,
+    "inf"
+   ],
+   "label_if_both_include_zero": "specific to the median ratio statistic and concentrated in small-|B_p| points"
+  }
+ },
+ "secondary": {
+  "S1": "reverse standardisation",
+  "S2": "unstandardised on S; composition share",
+  "S2b": "MLM fine-bin matched-K contrasts",
+  "S3": "cellwise contrasts with sup-t band",
+  "S4": "Delta_std other five strain bins, own support",
+  "S5": {
+   "lambda": [
+    0.25,
+    0.75
+   ]
+  },
+  "S6": "conditional RMS of B_p per support cell",
+  "AA_calibration": {
+   "splits": 100,
+   "draws": 200,
+   "seed": 26092403,
+   "cap_minutes": 120
+  }
+ },
+ "R1a": {
+  "radii": [
+   "R_T(0.7)",
+   "R_s(0.7)",
+   "R_N_med(0.5)",
+   "R_med(0.5)"
+  ],
+  "conditions": [
+   "six strain bins",
+   "seven Z bands pooled over K",
+   "unconditional",
+   "adequately sampled cells"
+  ]
+ },
+ "R1b": {
+  "statistic": "rho_Q = <(T_R Q)^2|c>/<Q^2|c> vs rho_H = <||T_R Hdev||^2|c>/<||Hdev||^2|c>",
+  "alpha": 0.7,
+  "separates": "paired interval of R_Q-R_T excludes 0 in strain bins holding >= 50% volume",
+  "near_equivalent": "every supported strain bin: interval of (R_Q-R_T)/R_T within +-0.10"
+ },
+ "R1c": {
+  "criteria": [
+   "BP: <||X-T_R X||^2|c> = <||T_R X||^2|c>",
+   "eventwise: median ||T_R X||/||X|| = 0.5"
+  ],
+  "tensors": [
+   "S_dev",
+   "H_dev"
+  ],
+  "conditions": [
+   "seven Z bands pooled over K (decision)",
+   "six strain bins pooled over Z",
+   "cells"
+  ],
+  "seed": 26092404,
+  "draws": 2000,
+  "replication_gate": "slope ln R_c^S vs ln median Z over supported bands: upper 95% bound < 0; compare with gamma/4 = 0.17-0.19",
+  "ratio_band": [
+   0.9,
+   1.1
+  ],
+  "exponent_margin": 0.05,
+  "volume_fraction_for_ratio": 0.5,
+  "replay_gate": {
+   "cubes": [
+    0,
+    1
+   ],
+   "n_cell": "exact",
+   "relative_tolerance": 1e-06,
+   "hist_count_tolerance_fraction": 1e-05
+  },
+  "O2b": {
+   "cubes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "mlm_seed": "26092211+i",
+   "n_cell": "exact"
+  }
+ },
+ "O1": {
+  "statistic": "m(R) = <B_ext(R)|c>/RMS(B_p|c)",
+  "half_reach_only_if_lower_bound_abs_mean_over_rms_exceeds": 0.03
+ }
+}

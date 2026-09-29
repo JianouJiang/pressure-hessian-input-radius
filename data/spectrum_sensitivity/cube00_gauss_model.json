@@ -1,0 +1,129 @@
+{
+ "tag": "gauss",
+ "dataset": "c613",
+ "analytic_multiplier": false,
+ "kmean_scale": 1.0,
+ "spectrum_estimator": "model",
+ "bp_cells": true,
+ "side": 192,
+ "valid_side": 120,
+ "margin_points": 36,
+ "n_valid": 1728000,
+ "lo": [
+  3360,
+  5696,
+  5376
+ ],
+ "common_radii_eta": [
+  2.2201038973668736,
+  4.440207794733747,
+  6.6603116921006205,
+  8.880415589467495,
+  11.100519486834369,
+  13.320623384201241,
+  15.540727281568115,
+  17.76083117893499
+ ],
+ "grid_spacing_over_eta": 0.5550259743417184,
+ "mean_K_over_documented": 0.5389123693123687,
+ "mean_Omega_over_documented": 0.5533852324421956,
+ "homogeneity_ratio_Om_over_2KS": 1.0268556892622334,
+ "poisson_residual_rms_over_rms_2Q": 6.649035345748382e-05,
+ "Bp_rms_tau3": 0.049759573569507116,
+ "Bp_mean_tau3": -0.0004969789028467032,
+ "mean_Q_over_rmsQ": 0.026415529432582595,
+ "bin_volume_fraction_standard": [
+  0.9037557870370371,
+  0.09437326388888889,
+  0.0018709490740740741,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "seed": 26092211,
+ "gradvar_full_crop": 4287.513456127106,
+ "gradvar_valid": 4491.853157330765,
+ "gradvar_parent_full_crop": 4287.513456572777,
+ "gradvar_over_parent": 0.9999999998960538,
+ "tailfit": {
+  "estimator": "pope_model",
+  "L_over_eta": 2000.0,
+  "gradvar_ratio": 0.9999999998960538,
+  "energy_ratio": 0.36623124104407795
+ },
+ "normalisation": "<K_S> = eps/(4 nu) x 1.0 for DNS and surrogate fields",
+ "bins": [
+  {
+   "bin": 0,
+   "n": 1561690,
+   "R_med": {
+    "value": 5.734999750785299,
+    "status": "observed",
+    "bound": null
+   },
+   "R_s": {
+    "value": 4.969795483323819,
+    "status": "observed",
+    "bound": null
+   },
+   "R_T": {
+    "value": 5.049912063579231,
+    "status": "observed",
+    "bound": null
+   },
+   "K_median": 0.434044809510934
+  },
+  {
+   "bin": 1,
+   "n": 163077,
+   "R_med": {
+    "value": 5.253487272868796,
+    "status": "observed",
+    "bound": null
+   },
+   "R_s": {
+    "value": 4.508786144441384,
+    "status": "observed",
+    "bound": null
+   },
+   "R_T": {
+    "value": 4.8260712053262855,
+    "status": "observed",
+    "bound": null
+   },
+   "K_median": 1.1857872240162426
+  },
+  {
+   "bin": 2,
+   "n": 3233,
+   "R_med": {
+    "value": 4.944149370788655,
+    "status": "observed",
+    "bound": null
+   },
+   "R_s": {
+    "value": 4.2564165195947625,
+    "status": "observed",
+    "bound": null
+   },
+   "R_T": {
+    "value": 4.303056148781703,
+    "status": "observed",
+    "bound": null
+   },
+   "K_median": 2.186100577083613
+  },
+  {
+   "bin": 3,
+   "n": 0
+  },
+  {
+   "bin": 4,
+   "n": 0
+  },
+  {
+   "bin": 5,
+   "n": 0
+  }
+ ]
+}

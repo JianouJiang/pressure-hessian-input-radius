@@ -1,0 +1,129 @@
+{
+ "tag": "gauss",
+ "side": 192,
+ "valid_side": 120,
+ "margin_points": 36,
+ "n_valid": 1728000,
+ "lo": [
+  3360,
+  5696,
+  5376
+ ],
+ "common_radii_eta": [
+  2.2201038973668736,
+  4.440207794733747,
+  6.6603116921006205,
+  8.880415589467495,
+  11.100519486834369,
+  13.320623384201241,
+  15.540727281568115,
+  17.76083117893499
+ ],
+ "mean_K_over_documented": 0.6945334667049688,
+ "mean_Omega_over_documented": 0.7217214805676304,
+ "homogeneity_ratio_Om_over_2KS": 1.0391457217917057,
+ "poisson_residual_rms_over_rms_2Q": 4.307504718863581e-05,
+ "Bp_rms_tau3": 0.06958256598395639,
+ "Bp_mean_tau3": -0.002204143829003843,
+ "mean_Q_over_rmsQ": 0.038881468882046806,
+ "bin_volume_fraction_standard": [
+  0.8032899305555555,
+  0.1854513888888889,
+  0.011075810185185185,
+  0.00018287037037037038,
+  0.0,
+  0.0
+ ],
+ "seed": 26092211,
+ "normalisation": "documented <K_S> = eps/(4 nu) for both DNS and Gaussian fields",
+ "bins": [
+  {
+   "bin": 0,
+   "n": 1388085,
+   "R_med": {
+    "value": 8.786486296383117,
+    "status": "observed",
+    "bound": null
+   },
+   "R_s": {
+    "value": 7.693832837617356,
+    "status": "observed",
+    "bound": null
+   },
+   "R_T": {
+    "value": 8.134414585173825,
+    "status": "observed",
+    "bound": null
+   },
+   "K_median": 0.5197343371997406
+  },
+  {
+   "bin": 1,
+   "n": 320460,
+   "R_med": {
+    "value": 7.782457433177146,
+    "status": "observed",
+    "bound": null
+   },
+   "R_s": {
+    "value": 6.909868031787041,
+    "status": "observed",
+    "bound": null
+   },
+   "R_T": {
+    "value": 7.607124546675324,
+    "status": "observed",
+    "bound": null
+   },
+   "K_median": 1.2381043930998663
+  },
+  {
+   "bin": 2,
+   "n": 19139,
+   "R_med": {
+    "value": 7.4711945042108185,
+    "status": "observed",
+    "bound": null
+   },
+   "R_s": {
+    "value": 6.358580211515652,
+    "status": "observed",
+    "bound": null
+   },
+   "R_T": {
+    "value": 7.119810015728001,
+    "status": "observed",
+    "bound": null
+   },
+   "K_median": 2.213870682675296
+  },
+  {
+   "bin": 3,
+   "n": 316,
+   "R_med": {
+    "value": 5.451849052303826,
+    "status": "observed",
+    "bound": null
+   },
+   "R_s": {
+    "value": 5.04685816256072,
+    "status": "observed",
+    "bound": null
+   },
+   "R_T": {
+    "value": 7.780472315579907,
+    "status": "observed",
+    "bound": null
+   },
+   "K_median": 4.197772208169502
+  },
+  {
+   "bin": 4,
+   "n": 0
+  },
+  {
+   "bin": 5,
+   "n": 0
+  }
+ ]
+}

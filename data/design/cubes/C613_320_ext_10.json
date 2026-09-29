@@ -1,0 +1,16 @@
+{
+ "simulation": "C613",
+ "dataset": "isotropic8192",
+ "time_index": 6,
+ "origin_native_0based": [
+  6688,
+  7568,
+  2464
+ ],
+ "side_points": 320,
+ "block_points": 16,
+ "origin_seed": null,
+ "extends": "C613_further_10",
+ "role": "cube",
+ "used": true
+}

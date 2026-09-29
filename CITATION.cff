@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Code and data for: An exact ball-filter identity for pressure-Hessian non-locality: receptive fields scale with the local Kolmogorov length"
+authors:
+  - family-names: Jiang
+    given-names: Jianou
+    orcid: "https://orcid.org/0009-0004-6581-0319"
+    affiliation: "Department of Engineering Science, University of Oxford"
+version: 2.0.0
+date-released: 2026-09-29
+license: MIT
+repository-code: "https://github.com/JianouJiang/pressure-hessian-input-radius"
+keywords:
+  - pressure Hessian
+  - non-locality
+  - ball filter
+  - velocity-gradient dynamics
+  - isotropic turbulence
+  - Kolmogorov length
+  - turbulence closure
+preferred-citation:
+  type: article
+  title: "An exact ball-filter identity for pressure-Hessian non-locality: receptive fields scale with the local Kolmogorov length"
+  authors:
+    - family-names: Jiang
+      given-names: Jianou
+      orcid: "https://orcid.org/0009-0004-6581-0319"
+      affiliation: "Department of Engineering Science, University of Oxford"
+  year: 2026
+  status: submitted
+  repository-code: "https://github.com/JianouJiang/pressure-hessian-input-radius"

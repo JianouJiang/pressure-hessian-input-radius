@@ -1,0 +1,13 @@
+{
+ "simulation": "1024",
+ "dataset": "isotropic1024coarse",
+ "time_index": 1751,
+ "origin_native_0based": [
+  240,
+  256,
+  816
+ ],
+ "side_points": 192,
+ "block_points": 16,
+ "origin_seed": 26092321
+}
